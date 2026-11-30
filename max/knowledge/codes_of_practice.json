@@ -1,0 +1,68 @@
+{
+  "_meta": {
+    "purpose": "Codes of practice Max may cite. Model Codes take effect only once approved in each jurisdiction (s 274). Always state the jurisdiction's version where known.",
+    "model_codes_index": "https://www.safeworkaustralia.gov.au/law-and-regulation/codes-practice",
+    "last_reviewed": "2026-11-30",
+    "recent_updates": [
+      "12 November 2026: Safe Work Australia updated 15 model Codes (incl. How to manage WHS risks, Abrasive blasting, Confined spaces, Demolition work, Excavation work, Managing noise) to support the move from workplace exposure standards (WES) to workplace exposure limits (WEL) on 1 December 2026.",
+      "March 2026: new model Code - Managing the risks of biological hazards at work.",
+      "January 2026: new model Code - Elevating work platforms (replaces two earlier guides).",
+      "19 February 2026: SA Codes on managing psychosocial hazards and on sexual and gender-based harassment commenced."
+    ]
+  },
+  "model_codes": [
+    {"title": "How to manage work health and safety risks", "regs": "Part 3.1", "topics": ["risk management", "hierarchy of control", "all hazards"], "doc_types": ["all"], "note": "Updated November 2026 (WEL transition)."},
+    {"title": "Work health and safety consultation, cooperation and coordination", "regs": "Act Part 5", "topics": ["consultation", "HSR", "multiple duty holders", "contractors"], "doc_types": ["all"]},
+    {"title": "Managing the work environment and facilities", "regs": "rr 40-41", "topics": ["facilities", "lighting", "heat", "amenities", "remote work"], "doc_types": ["policy", "risk_assessment", "procedure"]},
+    {"title": "First aid in the workplace", "regs": "r 42", "topics": ["first aid", "emergency"], "doc_types": ["all"]},
+    {"title": "Hazardous manual tasks", "regs": "Part 4.2", "topics": ["manual handling", "MSD", "patient handling", "lifting", "repetitive work", "vibration"], "doc_types": ["all"]},
+    {"title": "Managing noise and preventing hearing loss at work", "regs": "Part 4.1", "topics": ["noise", "hearing", "audiometry"], "doc_types": ["all"]},
+    {"title": "Managing risks of hazardous chemicals in the workplace", "regs": "Chapter 7", "topics": ["chemicals", "SDS", "register", "exposure limits", "WEL"], "doc_types": ["all"]},
+    {"title": "Labelling of workplace hazardous chemicals", "regs": "Chapter 7", "topics": ["chemicals", "labelling", "GHS"], "doc_types": ["procedure", "risk_assessment"]},
+    {"title": "Preparation of safety data sheets for hazardous chemicals", "regs": "Chapter 7", "topics": ["SDS"], "doc_types": ["procedure"]},
+    {"title": "Managing the risk of falls at workplaces", "regs": "Part 4.4", "topics": ["falls", "working at height", "ladders", "edge protection", "fall arrest", "rescue"], "doc_types": ["all"]},
+    {"title": "Managing the risk of falls in housing construction", "regs": "Part 4.4, Chapter 6", "topics": ["falls", "housing construction", "roofing", "scaffold"], "doc_types": ["swms", "tha", "daily_task_plan", "risk_assessment"]},
+    {"title": "Managing electrical risks in the workplace", "regs": "Part 4.7", "topics": ["electrical", "RCD", "test and tag", "isolation", "energised work", "overhead lines"], "doc_types": ["all"]},
+    {"title": "Confined spaces", "regs": "Part 4.3", "topics": ["confined space", "entry permit", "atmospheric testing", "standby", "rescue"], "doc_types": ["all"]},
+    {"title": "Construction work", "regs": "Chapter 6", "topics": ["construction", "SWMS", "high risk construction work", "WHS management plan", "principal contractor"], "doc_types": ["swms", "tha", "daily_task_plan", "risk_assessment", "procedure"]},
+    {"title": "Excavation work", "regs": "Chapter 6", "topics": ["excavation", "trench", "underground services", "collapse", "shoring", "benching"], "doc_types": ["swms", "tha", "daily_task_plan", "risk_assessment"]},
+    {"title": "Demolition work", "regs": "Part 4.6, Chapter 6", "topics": ["demolition", "structural collapse", "asbestos", "falling objects"], "doc_types": ["swms", "tha", "risk_assessment"]},
+    {"title": "Safe design of structures", "regs": "Act s 22", "topics": ["design", "structures", "designer duties"], "doc_types": ["policy", "procedure", "risk_assessment"]},
+    {"title": "Welding processes", "regs": "Chapter 7, Part 4.7", "topics": ["welding", "fume", "hot work", "UV", "fire"], "doc_types": ["all"]},
+    {"title": "Spray painting and powder coating", "regs": "Chapter 7", "topics": ["spray painting", "powder coating", "isocyanates", "flammable atmosphere"], "doc_types": ["all"]},
+    {"title": "Abrasive blasting", "regs": "Chapter 7", "topics": ["abrasive blasting", "silica", "dust", "noise"], "doc_types": ["all"]},
+    {"title": "Managing risks of plant in the workplace", "regs": "Chapter 5", "topics": ["plant", "machinery", "guarding", "isolation", "lockout", "mobile plant", "forklift", "traffic management"], "doc_types": ["all"]},
+    {"title": "Elevating work platforms", "regs": "Chapter 5, Part 4.4", "topics": ["EWP", "boom lift", "scissor lift", "entrapment", "crush", "rescue"], "doc_types": ["all"], "note": "New model Code, January 2026 - check adoption status in the jurisdiction."},
+    {"title": "How to safely remove asbestos", "regs": "Chapter 8", "topics": ["asbestos removal", "licensed removal", "clearance"], "doc_types": ["swms", "procedure", "risk_assessment"]},
+    {"title": "How to manage and control asbestos in the workplace", "regs": "Chapter 8", "topics": ["asbestos register", "asbestos management plan"], "doc_types": ["policy", "procedure", "risk_assessment"]},
+    {"title": "Managing psychosocial hazards at work", "regs": "rr 55A-55D", "topics": ["psychosocial", "bullying", "harassment", "fatigue", "workload", "job demands", "violence and aggression", "remote work", "trauma", "role clarity", "low job control"], "doc_types": ["all"], "note": "SA Code commenced 19 February 2026."},
+    {"title": "Sexual and gender-based harassment", "regs": "rr 55A-55D", "topics": ["sexual harassment", "gender-based harassment", "reporting"], "doc_types": ["policy", "procedure", "risk_assessment"], "note": "Cth instrument 2025 (F2025L00326); SA Code commenced 19 February 2026."},
+    {"title": "Managing the risks of biological hazards at work", "regs": "Part 3.1", "topics": ["biological", "infection control", "zoonoses", "sharps", "mould", "legionella"], "doc_types": ["all"], "note": "New model Code, March 2026 - check adoption status in the jurisdiction."},
+    {"title": "Managing the risks of respirable crystalline silica from engineered stone in the workplace", "regs": "Chapter 7 / engineered stone amendments", "topics": ["silica", "engineered stone", "dust"], "doc_types": ["all"], "note": "Engineered stone benchtops, panels and slabs prohibited from 1 July 2024; check current crystalline silica process requirements (from 1 September 2024)."},
+    {"title": "Healthcare and social assistance industry (online model Code)", "regs": "various", "topics": ["aged care", "disability", "health care", "patient handling", "occupational violence", "infection"], "doc_types": ["all"], "note": "Online version published March 2026 consolidating existing guidance - verify its status as an approved code in the jurisdiction."}
+  ],
+  "jurisdiction_specific_codes": [
+    {"jurisdiction": "QLD", "title": "Managing respirable crystalline silica dust exposure in construction and manufacturing of construction elements Code of Practice 2022"},
+    {"jurisdiction": "QLD", "title": "Managing the risk of psychosocial hazards at work Code of Practice 2022"},
+    {"jurisdiction": "QLD", "title": "Electrical safety codes of practice under the Electrical Safety Act 2002 (e.g. Working near overhead and underground electric lines; Managing electrical risks in the workplace)"},
+    {"jurisdiction": "NSW", "title": "NSW-specific codes listed by SafeWork NSW (check current list)"}
+  ],
+  "compliance_codes_vic": {
+    "index": "https://www.worksafe.vic.gov.au/compliance-codes",
+    "note": "Victorian Compliance Codes provide practical guidance; complying with a Compliance Code is deemed compliance with the duty it covers. Verify edition before citing.",
+    "codes": [
+      "Psychological health (Edition 1, September 2025)",
+      "Hazardous manual handling",
+      "Noise",
+      "Prevention of falls in general construction",
+      "Prevention of falls in housing construction",
+      "Confined spaces",
+      "Plant",
+      "Managing asbestos in workplaces",
+      "Removing asbestos in workplaces",
+      "Workplace amenities and work environment",
+      "First aid in the workplace",
+      "Communicating occupational health and safety across languages"
+    ]
+  }
+}

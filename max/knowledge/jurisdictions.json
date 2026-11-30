@@ -1,0 +1,173 @@
+{
+  "_meta": {
+    "purpose": "Primary WHS/OHS legislation Max reviews against, by Australian jurisdiction.",
+    "last_reviewed": "2026-11-30",
+    "maintainer": "KRS Solutions - verify against the authorised versions linked before relying on any reference.",
+    "numbering_note": "Provision numbers below follow the model WHS Act / model WHS Regulations. Harmonised jurisdictions broadly keep model numbering, but NSW (Regulation 2025), Tasmania (Regulations 2022) and WA (General Regulations 2022) have local variations. Victoria is not harmonised and uses different numbering throughout."
+  },
+  "jurisdictions": [
+    {
+      "code": "CTH",
+      "name": "Commonwealth (Comcare jurisdiction)",
+      "regulator": "Comcare",
+      "regulator_url": "https://www.comcare.gov.au",
+      "harmonised": true,
+      "act": {"title": "Work Health and Safety Act 2011 (Cth)", "url": "https://www.legislation.gov.au/C2011A00137/latest"},
+      "regulations": [
+        {"title": "Work Health and Safety Regulations 2011 (Cth)", "url": "https://www.legislation.gov.au/F2011L02664/latest"}
+      ],
+      "other_instruments": [
+        "Codes of practice are approved as legislative instruments under s 274, e.g. Work Health and Safety (Sexual and Gender-based Harassment) Code of Practice 2025 (F2025L00326)."
+      ],
+      "notes": [
+        "Applies to Commonwealth agencies, licensed self-insurers and other Comcare-covered employers only.",
+        "Industrial manslaughter offence in the Cth WHS Act from 1 July 2024 (inserted by the Fair Work Legislation Amendment (Closing Loopholes) Act 2023) - verify section reference."
+      ]
+    },
+    {
+      "code": "NSW",
+      "name": "New South Wales",
+      "regulator": "SafeWork NSW",
+      "regulator_url": "https://www.safework.nsw.gov.au",
+      "harmonised": true,
+      "act": {"title": "Work Health and Safety Act 2011 (NSW)", "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2011-010"},
+      "regulations": [
+        {"title": "Work Health and Safety Regulation 2025 (NSW)", "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2025-0440"},
+        {"title": "Work Health and Safety (Mines and Petroleum Sites) Act 2013 and Regulation 2022 (NSW) - mines and petroleum sites only", "url": "https://legislation.nsw.gov.au"}
+      ],
+      "other_instruments": [
+        "NSW approved codes of practice (largely the model Codes, with some NSW-specific codes) - list at SafeWork NSW."
+      ],
+      "notes": [
+        "The WHS Regulation 2025 commenced on publication on 22 August 2025 (Part 8A.4 from 1 October 2025) and replaced the WHS Regulation 2017. References to 2017 clauses should be read as the corresponding 2025 sections.",
+        "NSW departs from the model: r 55C requires psychosocial risks to be managed in accordance with the hierarchy of control in r 36.",
+        "Industrial manslaughter offence inserted by the WHS Amendment (Industrial Manslaughter) Act 2024 - verify commencement and section numbering."
+      ]
+    },
+    {
+      "code": "VIC",
+      "name": "Victoria",
+      "regulator": "WorkSafe Victoria",
+      "regulator_url": "https://www.worksafe.vic.gov.au",
+      "harmonised": false,
+      "act": {"title": "Occupational Health and Safety Act 2004 (Vic)", "url": "https://www.legislation.vic.gov.au/in-force/acts/occupational-health-and-safety-act-2004"},
+      "regulations": [
+        {"title": "Occupational Health and Safety Regulations 2017 (Vic)", "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/occupational-health-and-safety-regulations-2017"},
+        {"title": "Occupational Health and Safety (Psychological Health) Regulations 2025 (Vic) - commenced 1 December 2025", "url": "https://www.worksafe.vic.gov.au/psychological-health-regulations-frequently-asked-questions"}
+      ],
+      "other_instruments": [
+        "Victoria uses Compliance Codes (approved under the OHS Act) rather than codes of practice - see compliance_codes_vic in codes_of_practice.json."
+      ],
+      "notes": [
+        "Not harmonised. Use 'employer' and 'employee' (not PCBU and worker). The duty to eliminate or reduce risk 'so far as is reasonably practicable' is in s 20; employer duties s 21; employee duties s 25; consultation s 35.",
+        "Hierarchy of control is set out within the specific hazard Parts of the OHS Regulations 2017 (e.g. hazardous manual handling, plant, falls), not as one general regulation.",
+        "SWMS for high risk construction work: OHS Regulations 2017, Part 5.1 (r 327) - verify.",
+        "Workplace manslaughter offences in the OHS Act from 1 July 2020.",
+        "OHS (Psychological Health) Regulations 2025 commenced 1 December 2025, with Compliance Code 'Psychological health' (Edition 1, September 2025).",
+        "The OHS Regulations 2017 are due to sunset in 2027 and a remake is expected - check for a replacement before relying on regulation numbers."
+      ]
+    },
+    {
+      "code": "QLD",
+      "name": "Queensland",
+      "regulator": "WorkSafe Queensland (Office of Industrial Relations); Resources Safety and Health Queensland for mining",
+      "regulator_url": "https://www.worksafe.qld.gov.au",
+      "harmonised": true,
+      "act": {"title": "Work Health and Safety Act 2011 (Qld)", "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2011-018"},
+      "regulations": [
+        {"title": "Work Health and Safety Regulation 2011 (Qld)", "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/sl-2011-0240"},
+        {"title": "Electrical Safety Act 2002 and Electrical Safety Regulation 2013 (Qld) - electrical work", "url": "https://www.legislation.qld.gov.au"},
+        {"title": "Coal Mining Safety and Health Act 1999 / Mining and Quarrying Safety and Health Act 1999 (Qld) - mines and quarries", "url": "https://www.legislation.qld.gov.au"}
+      ],
+      "other_instruments": [
+        "Queensland approves its own versions of codes, including Qld-specific codes (e.g. Managing respirable crystalline silica dust exposure in construction and manufacturing of construction elements Code of Practice 2022; Managing the risk of psychosocial hazards at work Code of Practice 2022)."
+      ],
+      "notes": [
+        "Industrial manslaughter offence in force since 2017.",
+        "Workplace exposure limits: most WELs apply from 1 December 2026, with transitional arrangements for 15 substances until 1 December 2029."
+      ]
+    },
+    {
+      "code": "SA",
+      "name": "South Australia",
+      "regulator": "SafeWork SA",
+      "regulator_url": "https://www.safework.sa.gov.au",
+      "harmonised": true,
+      "act": {"title": "Work Health and Safety Act 2012 (SA)", "url": "https://www.legislation.sa.gov.au/lz?path=%2FC%2FA%2FWORK%20HEALTH%20AND%20SAFETY%20ACT%202012"},
+      "regulations": [
+        {"title": "Work Health and Safety Regulations 2012 (SA)", "url": "https://www.legislation.sa.gov.au/lz?path=%2FC%2FR%2FWORK%20HEALTH%20AND%20SAFETY%20REGULATIONS%202012"},
+        {"title": "Mines and Works Inspection Act 1920 (SA) - mines and works (check alongside WHS Act)", "url": "https://www.legislation.sa.gov.au"}
+      ],
+      "other_instruments": [
+        "SA approved codes of practice under s 274 - list at https://www.safework.sa.gov.au/resources/codes-of-practice"
+      ],
+      "notes": [
+        "Psychosocial risk regulations (WHS (Psychosocial Risks) Amendment Regulations 2023) in effect in SA from 25 December 2023.",
+        "SA Codes of Practice 'Managing psychosocial hazards at work' and 'Sexual and gender-based harassment' commenced 19 February 2026 (approved under s 274).",
+        "Industrial manslaughter offence in the SA WHS Act from 1 July 2024 - verify section reference.",
+        "Primary jurisdiction for KRS Solutions."
+      ]
+    },
+    {
+      "code": "WA",
+      "name": "Western Australia",
+      "regulator": "WorkSafe WA",
+      "regulator_url": "https://www.worksafe.wa.gov.au",
+      "harmonised": true,
+      "act": {"title": "Work Health and Safety Act 2020 (WA)", "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147282.html"},
+      "regulations": [
+        {"title": "Work Health and Safety (General) Regulations 2022 (WA)", "url": "https://www.legislation.wa.gov.au"},
+        {"title": "Work Health and Safety (Mines) Regulations 2022 (WA)", "url": "https://www.legislation.wa.gov.au"},
+        {"title": "Work Health and Safety (Petroleum and Geothermal Energy Operations) Regulations 2022 (WA)", "url": "https://www.legislation.wa.gov.au"}
+      ],
+      "other_instruments": [
+        "WA approved codes of practice - list at WorkSafe WA."
+      ],
+      "notes": [
+        "WHS Act 2020 and Regulations commenced 31 March 2022.",
+        "Industrial manslaughter offences are in the WHS Act 2020 (WA).",
+        "Workplace exposure limits: WA implementation period 1 December 2026 to 30 November 2027 (WorkSafe WA Statement of Regulatory Intent, November 2026)."
+      ]
+    },
+    {
+      "code": "TAS",
+      "name": "Tasmania",
+      "regulator": "WorkSafe Tasmania",
+      "regulator_url": "https://worksafe.tas.gov.au",
+      "harmonised": true,
+      "act": {"title": "Work Health and Safety Act 2012 (Tas)", "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2012-001"},
+      "regulations": [
+        {"title": "Work Health and Safety Regulations 2022 (Tas)", "url": "https://www.legislation.tas.gov.au"},
+        {"title": "Mines Work Health and Safety (Supplementary Requirements) Act 2012 (Tas) - mines", "url": "https://www.legislation.tas.gov.au"}
+      ],
+      "other_instruments": ["Tasmanian approved codes of practice - list at WorkSafe Tasmania."],
+      "notes": ["Regulations remade in 2022; numbering broadly follows the model but check locally."]
+    },
+    {
+      "code": "ACT",
+      "name": "Australian Capital Territory",
+      "regulator": "WorkSafe ACT",
+      "regulator_url": "https://www.worksafe.act.gov.au",
+      "harmonised": true,
+      "act": {"title": "Work Health and Safety Act 2011 (ACT)", "url": "https://www.legislation.act.gov.au/a/2011-35"},
+      "regulations": [
+        {"title": "Work Health and Safety Regulation 2011 (ACT)", "url": "https://www.legislation.act.gov.au/sl/2011-36"}
+      ],
+      "other_instruments": ["ACT codes of practice are approved as notifiable instruments - see the ACT Legislation Register."],
+      "notes": ["Industrial manslaughter offence under the Crimes Act 1900 (ACT) since 2004."]
+    },
+    {
+      "code": "NT",
+      "name": "Northern Territory",
+      "regulator": "NT WorkSafe",
+      "regulator_url": "https://worksafe.nt.gov.au",
+      "harmonised": true,
+      "act": {"title": "Work Health and Safety (National Uniform Legislation) Act 2011 (NT)", "url": "https://legislation.nt.gov.au"},
+      "regulations": [
+        {"title": "Work Health and Safety (National Uniform Legislation) Regulations 2011 (NT)", "url": "https://legislation.nt.gov.au"}
+      ],
+      "other_instruments": ["NT approved codes of practice - list at NT WorkSafe."],
+      "notes": ["Industrial manslaughter offence in force since 2020."]
+    }
+  ]
+}

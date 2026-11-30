@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "purpose": "Core model WHS Act and model WHS Regulations provisions Max checks documents against. Harmonised jurisdictions only; for Victoria use the OHS Act 2004 / OHS Regulations 2017 equivalents.",
+    "source_act": "https://www.safeworkaustralia.gov.au/law-and-regulation/model-whs-laws",
+    "last_reviewed": "2026-11-30"
+  },
+  "act": [
+    {"ref": "s 17", "topic": "Management of risks - eliminate risks so far as is reasonably practicable (SFAIRP); if not, minimise SFAIRP"},
+    {"ref": "s 18", "topic": "What is 'reasonably practicable' - likelihood, degree of harm, knowledge, availability and suitability of controls, cost"},
+    {"ref": "s 19", "topic": "Primary duty of care of a PCBU, incl. safe systems of work, plant, structures, substances, facilities, information/training/instruction/supervision, monitoring of health and conditions"},
+    {"ref": "s 27", "topic": "Duty of officers - due diligence (s 27(5): knowledge, understanding, resources, processes, compliance verification)"},
+    {"ref": "s 28", "topic": "Duties of workers - take reasonable care, comply with reasonable instructions, cooperate with policies and procedures"},
+    {"ref": "s 29", "topic": "Duties of other persons at the workplace"},
+    {"ref": "ss 35-39", "topic": "Notifiable incidents, notification and preservation of the incident site"},
+    {"ref": "s 46", "topic": "Duty to consult, cooperate and coordinate with other duty holders"},
+    {"ref": "ss 47-49", "topic": "Duty to consult workers; nature of consultation; when consultation is required (identifying hazards, deciding controls, changes, procedures)"},
+    {"ref": "s 84", "topic": "Right of workers to cease unsafe work (serious risk from immediate or imminent exposure)"},
+    {"ref": "s 85", "topic": "HSR may direct unsafe work to cease"},
+    {"ref": "s 274", "topic": "Approved codes of practice; s 275 - use of codes in proceedings (admissible as evidence of what is known about a hazard and its control)"}
+  ],
+  "regulations": [
+    {"ref": "Part 3.1 (rr 32-38)", "topic": "Managing risks to health and safety", "detail": "r 34 identify hazards; r 35 eliminate or minimise risk; r 36 hierarchy of control measures; r 37 maintain controls so they remain effective; r 38 review controls (incl. triggers: control not effective, change, new hazard, consultation indicates review needed, HSR request)"},
+    {"ref": "r 36", "topic": "Hierarchy of control measures", "detail": "Eliminate; if not reasonably practicable minimise by substitution, isolation, engineering controls (alone or in combination); then administrative controls; then PPE. Administrative controls and PPE alone only where higher-order controls are not reasonably practicable or to supplement them."},
+    {"ref": "r 39", "topic": "Provision of information, training and instruction suitable to the nature of the work, risks and controls"},
+    {"ref": "rr 40-41", "topic": "Duty in relation to general workplace facilities; duty to provide and maintain adequate facilities"},
+    {"ref": "r 42", "topic": "First aid"},
+    {"ref": "r 43", "topic": "Emergency plans - procedures, evacuation, notifying emergency services, testing"},
+    {"ref": "rr 44-47", "topic": "Personal protective equipment - provision, suitability, use, information and training"},
+    {"ref": "r 48", "topic": "Remote or isolated work - effective communication and assistance"},
+    {"ref": "rr 50-52", "topic": "Airborne contaminants - exposure standards / workplace exposure limits and monitoring (WEL list replaces WES list from 1 December 2026)"},
+    {"ref": "rr 54-55", "topic": "Falling objects"},
+    {"ref": "rr 55A-55D", "topic": "Psychosocial risks", "detail": "Identify psychosocial hazards, control risks, have regard to duration/frequency/severity, design of work, systems of work, workplace interactions, information/training. NSW r 55C applies the r 36 hierarchy."},
+    {"ref": "Part 4.1 (rr 56-59)", "topic": "Noise - exposure standard, audiometric testing"},
+    {"ref": "Part 4.2 (rr 60-61)", "topic": "Hazardous manual tasks - manage risks of MSDs, having regard to postures, movements, forces, vibration, duration/frequency, environment, design of work area, layout, systems of work"},
+    {"ref": "Part 4.3 (rr 62-77)", "topic": "Confined spaces - entry permits, isolation, atmosphere, communication, standby person, emergency, signage, training, records"},
+    {"ref": "Part 4.4 (rr 78-80)", "topic": "Falls - work on the ground or solid construction where reasonably practicable; fall prevention device; work positioning; fall arrest; emergency and rescue procedures"},
+    {"ref": "Part 4.5", "topic": "High risk work - licences (scaffolding, dogging, rigging, crane and hoist, forklift, pressure equipment etc.)"},
+    {"ref": "Part 4.6", "topic": "Demolition work - notification requirements"},
+    {"ref": "Part 4.7 (rr 144-166)", "topic": "General electrical safety - electrical equipment, inspection and testing (r 150 references AS/NZS 3760), RCDs, energised work prohibition and exceptions, overhead and underground lines"},
+    {"ref": "Chapter 5", "topic": "Plant and structures - guarding, operational controls, emergency stops, maintenance, isolation, registration of plant and designs"},
+    {"ref": "Chapter 6 (r 291)", "topic": "High risk construction work - 19 categories (falls > 2 m, telecommunications towers, demolition of load-bearing elements, asbestos disturbance, structural alterations requiring temporary support, confined spaces, shafts/trenches > 1.5 m, explosives, pressurised gas mains, chemical/fuel/refrigerant lines, energised electrical installations, contaminated or flammable atmospheres, tilt-up/precast, adjacent to roads/rail in use, powered mobile plant movement, artificial extremes of temperature, water/liquid drowning risk, diving)"},
+    {"ref": "rr 299-303", "topic": "Safe work method statements", "detail": "r 299 SWMS required for high risk construction work; r 300 compliance with SWMS (stop work if not followed); r 301 SWMS must be kept, available, in readily accessible form; content: identify HRCW, specify hazards and risks, describe control measures and how they will be implemented, monitored and reviewed; set out in a manner readily accessible and understandable to persons who use it; r 302 review and revise when controls revised; r 303 copy kept"},
+    {"ref": "rr 308-315", "topic": "Construction projects - principal contractor duties, WHS management plan, signage, security of site"},
+    {"ref": "Chapter 7", "topic": "Hazardous chemicals - register, manifest, SDS, labelling, health monitoring, lead (Part 7.2); GHS 7 adopted"},
+    {"ref": "Chapter 8", "topic": "Asbestos - asbestos register, asbestos management plan, licensed removal, clearance"},
+    {"ref": "Engineered stone / crystalline silica amendments", "topic": "Prohibition on work with engineered stone benchtops, panels and slabs from 1 July 2024; crystalline silica processes risk-control requirements from 1 September 2024 - verify numbering in the relevant jurisdiction"},
+    {"ref": "Chapter 9", "topic": "Major hazard facilities"},
+    {"ref": "Chapter 10", "topic": "Mines (not adopted in every jurisdiction - check state mining legislation)"}
+  ],
+  "victoria_equivalents": [
+    {"ref": "OHS Act 2004 s 20", "topic": "Concept of ensuring health and safety - eliminate risks SFAIRP, or reduce SFAIRP"},
+    {"ref": "OHS Act 2004 s 21", "topic": "Duties of employers to employees"},
+    {"ref": "OHS Act 2004 s 25", "topic": "Duties of employees"},
+    {"ref": "OHS Act 2004 s 35", "topic": "Duty to consult with employees"},
+    {"ref": "OHS Regulations 2017 Part 5.1", "topic": "Construction - high risk construction work and SWMS (r 327 - verify)"},
+    {"ref": "OHS (Psychological Health) Regulations 2025", "topic": "Identify, control (applying a hierarchy) and review psychosocial hazards; written prevention plan requirements for certain employers - verify thresholds"}
+  ]
+}
