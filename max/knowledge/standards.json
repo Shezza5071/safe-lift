@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "purpose": "Standards Max may cite. Very few standards are called up directly by the WHS Act or Regulations; most are referenced in codes of practice or are recognised good practice. Max must state which, and never present a voluntary standard as a legal requirement.",
+    "last_reviewed": "2026-11-30"
+  },
+  "called_up_or_referenced_by_regulations": [
+    {"id": "AS/NZS 3760", "title": "In-service safety inspection and testing of electrical equipment and RCDs", "basis": "Referenced in model WHS Regulations r 150 (testing of electrical equipment in specified environments)"},
+    {"id": "AS/NZS 3000", "title": "Electrical installations (Wiring Rules)", "basis": "Called up by state electrical safety legislation"},
+    {"id": "Workplace exposure limits for airborne contaminants (Safe Work Australia)", "title": "WEL list", "basis": "Replaces the Workplace Exposure Standards list from 1 December 2026 (with deferrals for phosphine and diesel particulate matter, and jurisdictional transition arrangements in Qld and WA)"},
+    {"id": "GHS Revision 7", "title": "Globally Harmonised System of Classification and Labelling of Chemicals", "basis": "Adopted by the WHS Regulations for hazardous chemical classification and labelling"}
+  ],
+  "referenced_in_codes_of_practice": [
+    {"id": "AS/NZS 3012", "title": "Electrical installations - construction and demolition sites", "code": "Managing electrical risks; Construction work"},
+    {"id": "AS/NZS 4836", "title": "Safe working on or near low-voltage and extra-low voltage electrical installations and equipment", "code": "Managing electrical risks"},
+    {"id": "AS/NZS 1269", "title": "Occupational noise management (series)", "code": "Managing noise and preventing hearing loss"},
+    {"id": "AS/NZS 1715 / AS/NZS 1716", "title": "Selection, use and maintenance of respiratory protective equipment / Respiratory protective devices", "code": "Hazardous chemicals; Abrasive blasting; Asbestos"},
+    {"id": "AS/NZS 1891", "title": "Personal equipment for work at height (series)", "code": "Managing the risk of falls"},
+    {"id": "AS/NZS 1576 / AS/NZS 4576", "title": "Scaffolding / Guidelines for scaffolding", "code": "Managing the risk of falls; Construction work"},
+    {"id": "AS/NZS 1892", "title": "Portable ladders", "code": "Managing the risk of falls"},
+    {"id": "AS 1657", "title": "Fixed platforms, walkways, stairways and ladders", "code": "Managing the risk of falls"},
+    {"id": "AS 2550 series", "title": "Cranes, hoists and winches - Safe use (incl. AS 2550.10 Mobile elevating work platforms)", "code": "Managing risks of plant; Elevating work platforms"},
+    {"id": "AS 1418 series", "title": "Cranes, hoists and winches - design", "code": "Managing risks of plant"},
+    {"id": "AS 4024 series", "title": "Safety of machinery", "code": "Managing risks of plant"},
+    {"id": "AS 2865", "title": "Confined spaces", "code": "Confined spaces"},
+    {"id": "AS 2601", "title": "Demolition of structures", "code": "Demolition work"},
+    {"id": "AS 1940", "title": "Storage and handling of flammable and combustible liquids", "code": "Hazardous chemicals"},
+    {"id": "AS 3745", "title": "Planning for emergencies in facilities", "code": "Emergency plans (r 43) guidance"},
+    {"id": "AS 1319", "title": "Safety signs for the occupational environment", "code": "Various"},
+    {"id": "AS/NZS 4602.1", "title": "High visibility safety garments", "code": "Traffic management / plant"},
+    {"id": "AS/NZS 1337 / AS/NZS 1801 / AS/NZS 2210", "title": "Eye protection / Occupational protective helmets / Safety footwear", "code": "PPE guidance"}
+  ],
+  "management_system_and_good_practice": [
+    {"id": "AS/NZS ISO 45001:2018", "title": "Occupational health and safety management systems - requirements", "basis": "Voluntary; replaced AS/NZS 4801:2001. Not a legal requirement."},
+    {"id": "ISO 45003:2021", "title": "Psychological health and safety at work - guidelines for managing psychosocial risks", "basis": "Voluntary guidance; aligns with psychosocial regulations and codes."},
+    {"id": "AS ISO 31000:2018", "title": "Risk management - guidelines", "basis": "Voluntary; framework for risk assessment methodology."},
+    {"id": "ICMM Critical Control Management", "title": "Critical control management implementation guide / CCM protocol", "basis": "Industry good practice for fatal and catastrophic hazards (mining, construction, utilities). Not legislative."},
+    {"id": "Bowtie methodology", "title": "Bowtie risk analysis", "basis": "Good practice method for identifying preventive and mitigating critical controls. Not legislative."}
+  ]
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Max | KRS Solutions</title>
+  <link rel="icon" href="krs-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="Max home">
+      <img src="krs-logo.png" alt="KRS Solutions logo">
+      <span><strong>Max</strong><small>WHS advisor by KRS Solutions</small></span>
+    </a>
+    <nav id="nav" hidden>
+      <a href="#/">Reviews</a>
+      <a href="#/new" class="btn btn-primary">+ New review</a>
+      <a href="#/users" id="nav-users" hidden>Users</a>
+      <span id="whoami" class="who"></span>
+      <button id="logout" class="btn btn-ghost">Sign out</button>
+    </nav>
+  </header>
+  <div id="demo-banner" class="demo-banner" hidden>Demo mode: reviews are sample output. Set an Anthropic API key and turn demo mode off for real reviews.</div>
+  <main id="app" class="container"></main>
+  <footer class="footer">
+    <img src="krs-logo.png" alt="">
+    <div>
+      <strong>Keira Risk and Safety Solutions</strong> - Minimising Risk, Maximising Safety<br>
+      <span>Max gives advice to support, not replace, your duties under WHS law. Recommendations must be approved by a supervisor. Verify references against the authorised legislation.</span>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

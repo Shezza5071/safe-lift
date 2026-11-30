@@ -1,0 +1,101 @@
+{
+  "_meta": {"purpose": "The only document types Max will review, and what a complete version must contain.", "last_reviewed": "2026-11-30"},
+  "document_types": [
+    {
+      "code": "swms",
+      "name": "Safe Work Method Statement (SWMS)",
+      "legal_anchor": "Model WHS Regulations rr 291, 299-303 (Vic: OHS Regulations 2017 Part 5.1)",
+      "must_contain": [
+        "Which category(ies) of high risk construction work (r 291) it covers",
+        "The hazards relating to the HRCW and the risks arising from them",
+        "Control measures for each risk, and how they will be implemented, monitored and reviewed",
+        "Written so the people using it can readily access and understand it (plain language, languages of the crew)",
+        "Evidence of consultation with workers who will do the work",
+        "Principal contractor / PCBU details, site, job description, persons responsible",
+        "Review and revision triggers (r 302) and version control",
+        "Worker sign-on acknowledging the SWMS",
+        "Instruction that work stops if not carried out per the SWMS (r 300)"
+      ]
+    },
+    {
+      "code": "risk_assessment",
+      "name": "Risk assessment / risk register",
+      "legal_anchor": "Model WHS Act s 17; Regulations rr 32-38; Code: How to manage WHS risks",
+      "must_contain": [
+        "Defined scope, activity, location and people affected",
+        "Hazard identification method and the hazards identified (physical and psychosocial)",
+        "Risk analysis method with defined likelihood and consequence criteria",
+        "Controls selected using the hierarchy (r 36) with justification where higher-order controls are not reasonably practicable",
+        "Residual risk rating after controls",
+        "Owners, implementation dates, and how controls are maintained (r 37)",
+        "Review triggers and review date (r 38)",
+        "Evidence of consultation (ss 47-49)",
+        "Identification of critical controls for fatal/catastrophic hazards and how they are verified"
+      ]
+    },
+    {
+      "code": "procedure",
+      "name": "Procedure / safe work procedure / SOP",
+      "legal_anchor": "Model WHS Act s 19(3)(c) safe systems of work; Regulations r 39; relevant hazard Code",
+      "must_contain": [
+        "Purpose, scope and when it applies",
+        "Roles and responsibilities, including supervision",
+        "Step-by-step method with hazards and controls at each step",
+        "Required competencies, licences (Part 4.5) and training",
+        "Plant, equipment, isolation and PPE requirements",
+        "Permits required (hot work, confined space, isolation, excavation, working at height)",
+        "Emergency and rescue arrangements",
+        "Stop-work criteria and how to raise concerns",
+        "References to legislation and codes; document control, version, approval and review date"
+      ]
+    },
+    {
+      "code": "policy",
+      "name": "WHS policy",
+      "legal_anchor": "Model WHS Act ss 19, 27 (officer due diligence), 47-49",
+      "must_contain": [
+        "Commitment to eliminate or minimise risks SFAIRP, including psychosocial risks",
+        "Roles and accountabilities of officers, managers, workers and others",
+        "Consultation, representation and issue resolution arrangements",
+        "Resourcing and how compliance is verified (s 27(5))",
+        "Incident reporting and notifiable incidents",
+        "Signed and dated by the most senior officer, communicated, and with a review date"
+      ]
+    },
+    {
+      "code": "tha",
+      "name": "Task hazard assessment (THA / JHA / JSA / Take 5)",
+      "legal_anchor": "Model WHS Regulations rr 34-38; relevant hazard Code",
+      "must_contain": [
+        "Task broken into steps in the order performed",
+        "Hazards for each step (incl. environment, interfaces, plant, people, psychosocial factors such as time pressure and fatigue)",
+        "Controls for each hazard, placed on the hierarchy",
+        "Residual risk and go / no-go decision",
+        "Crew names and sign-on, and supervisor review",
+        "Triggers to stop and reassess (change in conditions, scope, people)"
+      ]
+    },
+    {
+      "code": "daily_task_plan",
+      "name": "Daily task plan / pre-start / take-5 board",
+      "legal_anchor": "Model WHS Act s 19 (safe systems, supervision); ss 46-49 (consultation and coordination); Regulations rr 37-39",
+      "must_contain": [
+        "Today's tasks, location and crew",
+        "Linked SWMS / THA / permits / isolations and confirmation they are current",
+        "Changes since the last shift (conditions, scope, people, plant)",
+        "Weather, heat, light and environmental conditions",
+        "Simultaneous operations and interfaces with other crews or contractors",
+        "Critical control checks for fatal hazards",
+        "Plant pre-start checks and licences",
+        "Emergency arrangements for the day",
+        "Crew sign-on and supervisor verification"
+      ]
+    }
+  ],
+  "out_of_scope_examples": [
+    "Employment contracts, rosters or HR policies without a WHS component",
+    "Financial, marketing or commercial documents",
+    "Medical records or individual health information",
+    "Engineering certifications requiring a licensed engineer's sign-off (Max can flag WHS gaps but cannot certify)"
+  ]
+}
